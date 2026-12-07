@@ -1,0 +1,705 @@
+[
+    {
+        "market": "Tunisia",
+        "ticker": "BVMT",
+        "isin": "INDEX",
+        "company": "TUNINDEX",
+        "lien": "en/stock-markets/bvmt"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ADWYA",
+        "isin": "TN0007250012",
+        "company": "ADWYA",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ADWYA",
+        "sector": "INDUSTRIES PHARMACEUTIQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "AETEC",
+        "isin": "TN0007500010",
+        "company": "AETEC",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=AETEC",
+        "sector": "TECHNOLOGIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "AL",
+        "isin": "TN0002300358",
+        "company": "Air Liquide Tunisie",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=AL",
+        "sector": "CHIMIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "AB",
+        "isin": "TN0003400058",
+        "company": "Amen Bank",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=AB",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ATB",
+        "isin": "TN0003600350",
+        "company": "Arab Tunisian Bank",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ATB",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ARTL",
+        "isin": "TN0004700100",
+        "company": "Arab Tunisian Lease",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ARTL"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ARTES",
+        "isin": "TN0007300015",
+        "company": "ARTES Renault",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ARTES",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "AMV",
+        "isin": "TNDKJ8O68X14",
+        "company": "Assurances Maghrebia Vie",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=AMV",
+        "sector": "ASSURANCES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ASSMA",
+        "isin": "TN0007830011",
+        "company": "Assurances Maghrebia",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ASSMA",
+        "sector": "ASSURANCES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "AST",
+        "isin": "TN0003000452",
+        "company": "ASTREE Assurances",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=AST",
+        "sector": "ASSURANCES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SAM",
+        "isin": "TN0007740012",
+        "company": "Atelier du Meuble Intérieurs",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SAM",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "AMS.TN",
+        "isin": "TN0001500859",
+        "company": "Ateliers Mecanique du Sahel",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=AMS.TN"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TJARI",
+        "isin": "TN0001600154",
+        "company": "Attijari Bank",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TJARI",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TJL",
+        "isin": "TN0006610018",
+        "company": "Attijari Leasing",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TJL",
+        "sector": "SERVICES FINANCIERS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BT",
+        "isin": "TN0002200053",
+        "company": "Banque de Tunisie",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BT",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BTE",
+        "isin": "TN0001300557",
+        "company": "Banque de Tunisie et des Emirats",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BTE",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BIAT",
+        "isin": "TN0001800457",
+        "company": "Banque Internationale Arabe de Tunisie",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BIAT",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BNA",
+        "isin": "TN0003100609",
+        "company": "Banque Nationale Agricole",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BNA",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BL",
+        "isin": "TN0007580012",
+        "company": "Best Lease",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BL",
+        "sector": "SERVICES FINANCIERS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BHASS",
+        "isin": "TN0006550016",
+        "company": "BH Assurance",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BHASS",
+        "sector": "ASSURANCES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BH",
+        "isin": "TN0001900604",
+        "company": "BH Bank",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BH",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ML",
+        "isin": "TN0006720049",
+        "company": "BH Leasing",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ML",
+        "sector": "SERVICES FINANCIERS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "BNASS",
+        "isin": "TN0007680010",
+        "company": "BNA Assurances",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=BNASS",
+        "sector": "ASSURANCES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "CC",
+        "isin": "TN0007400013",
+        "company": "Carthage Cement",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=CC",
+        "sector": "MATIERES PREMIERES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "CELL",
+        "isin": "TN0007590011",
+        "company": "Cellcom",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=CELL",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "CREAL",
+        "isin": "TN0007640014",
+        "company": "Cerealis",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=CREAL",
+        "sector": "AGRO-ALIMENTAIRE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "CITY",
+        "isin": "TN0007550015",
+        "company": "City Cars",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=CITY",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "CIL.TN",
+        "isin": "TN0004200853",
+        "company": "Compagnie Internationale de Leasing",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=CIL.TN"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "DH",
+        "isin": "TN0007670011",
+        "company": "Delice Holding",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=DH",
+        "sector": "AGRO-ALIMENTAIRE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ELBEN",
+        "isin": "TN0003300902",
+        "company": "Elbene Industrie",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ELBEN",
+        "sector": "AGRO-ALIMENTAIRE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "LSTR",
+        "isin": "TN0006650014",
+        "company": "Electrostar",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=LSTR",
+        "sector": "PRODUITS MENAGERS ET DE SOINS PERSONNEL"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "NAKL",
+        "isin": "TN0007410012",
+        "company": "Ennakl",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=NAKL",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SOKNA",
+        "isin": "TN0007210016",
+        "company": "Essoukna",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SOKNA",
+        "sector": "BATIMENT ET MATERIAUX DE CONSTRUCTIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ECYCL",
+        "isin": "TN0007570013",
+        "company": "Euro Cycles",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ECYCL",
+        "sector": "TECHNOLOGIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "GIF",
+        "isin": "TN0007130016",
+        "company": "Gif Filter",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=GIF",
+        "sector": "AUTOMOBILES ET EQUIPEMENTS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "HL",
+        "isin": "TN0007310139",
+        "company": "Hannibal Lease",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=HL",
+        "sector": "SERVICES FINANCIERS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "XABYT",
+        "isin": "TN0007490014",
+        "company": "Hexabyte",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=XABYT",
+        "sector": "TECHNOLOGIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ICF",
+        "isin": "TN0003200755",
+        "company": "Industries Chimiques du Fluor",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ICF",
+        "sector": "CHIMIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ASSAD",
+        "isin": "TN0007140015",
+        "company": "L Accumulateur Tunisien - ASSAD",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ASSAD",
+        "sector": "AUTOMOBILES ET EQUIPEMENTS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "UMED",
+        "isin": "TN0007720014",
+        "company": "Laboratoires UNIMED",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=UMED",
+        "sector": "INDUSTRIES PHARMACEUTIQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "LNDOR",
+        "isin": "TN0007510019",
+        "company": "Land Or",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=LNDOR",
+        "sector": "AGRO-ALIMENTAIRE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SCBTU",
+        "isin": "TN0007350010",
+        "company": "Les Ciments de Bizerte",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SCBTU",
+        "sector": "MATIERES PREMIERES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "MAG",
+        "isin": "TN0006440010",
+        "company": "Magasin General",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=MAG",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "MIP",
+        "isin": "TN0007660012",
+        "company": "Maghreb International Publicité - MIP",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=MIP",
+        "sector": "BRVM - INDUSTRIELS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "MPBS",
+        "isin": "TN0007620016",
+        "company": "Manufacture de Panneaux Bois du Sud",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=MPBS",
+        "sector": "BRVM - INDUSTRIELS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "NBL",
+        "isin": "TN0007540016",
+        "company": "New Body Line",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=NBL",
+        "sector": "BRVM - CONSOMMATION DE BASE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "MNP.TN",
+        "isin": "TN0001000108",
+        "company": "Nouvelle Maison de la Ville de Tunis (MONOPRIX)",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=MNP.TN"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "PLAST",
+        "isin": "TN0007700016",
+        "company": "Officeplast",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=PLAST",
+        "sector": "BRVM - CONSOMMATION DE BASE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "OTH",
+        "isin": "TN0007530017",
+        "company": "One Tech Holding",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=OTH",
+        "sector": "TECHNOLOGIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "PGH",
+        "isin": "TN0005700018",
+        "company": "Poulina Group Holding",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=PGH",
+        "sector": "AGRO-ALIMENTAIRE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SMD",
+        "isin": "TN0007730013",
+        "company": "SANIMED",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SMD",
+        "sector": "BATIMENT ET MATERIAUX DE CONSTRUCTIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SERVI",
+        "isin": "TN0007340011",
+        "company": "SERVICOM",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SERVI",
+        "sector": "TELECOMMUNICATIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SIPHA",
+        "isin": "TN0006670012",
+        "company": "SIPHAT",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SIPHA",
+        "sector": "INDUSTRIES PHARMACEUTIQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SMART",
+        "isin": "TNQPQXRODTH8",
+        "company": "Smart Tunisie",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SMART",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "ALKIM",
+        "isin": "TN0003800703",
+        "company": "Societe Chimique Alkimia",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=ALKIM",
+        "sector": "CHIMIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SAH",
+        "isin": "TN0007610017",
+        "company": "Societe d Articles Hygieniques - LILAS",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SAH",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SOPAT",
+        "isin": "TN0007290018",
+        "company": "Societe de Production Agricole Teboulba (SOPAT)",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SOPAT",
+        "sector": "AGRO-ALIMENTAIRE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SFBT",
+        "isin": "TN0001100254",
+        "company": "Societe Frigorifique et Brasserie de Tunis",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SFBT",
+        "sector": "AGRO-ALIMENTAIRE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SIMPA",
+        "isin": "TN0004000055",
+        "company": "Societe Immobiliere et de Participations",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SIMPA",
+        "sector": "BATIMENT ET MATERIAUX DE CONSTRUCTIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SITS",
+        "isin": "TN0007180011",
+        "company": "Societe Immobiliere Tuniso-Seoudienne",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SITS",
+        "sector": "BATIMENT ET MATERIAUX DE CONSTRUCTIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SIAME",
+        "isin": "TN0006590012",
+        "company": "Societe Industrielle d Appareillage et de Materiels Electriques",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SIAME",
+        "sector": "BIENS ET SERVICES INDUSTRIELS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SITEX",
+        "isin": "TN0004300307",
+        "company": "Societe Industrielle des Textiles (SITEX)",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SITEX"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SOMOC",
+        "isin": "TN0006780019",
+        "company": "Societe Moderne de Ceramique",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SOMOC",
+        "sector": "BATIMENT ET MATERIAUX DE CONSTRUCTIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STAR",
+        "isin": "TN0006060016",
+        "company": "Societe Tunisienne d Assurances et de Reassurances",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STAR",
+        "sector": "ASSURANCES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STA.TN",
+        "isin": "TNNGTFLC2986",
+        "company": "Société Tunisienne d Automobiles",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STA.TN"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SOTET",
+        "isin": "TN0006530018",
+        "company": "Societe Tunisienne d Entreprises de Telecommunications - SOTETEL",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SOTET",
+        "sector": "TELECOMMUNICATIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STEQ",
+        "isin": "TN0006640015",
+        "company": "Societe Tunisienne d Equipement",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STEQ",
+        "sector": "AUTOMOBILES ET EQUIPEMENTS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STB",
+        "isin": "TN0002600955",
+        "company": "Societe Tunisienne de Banque",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STB",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TAIR",
+        "isin": "TN0001200401",
+        "company": "Societe Tunisienne de l Air - Tunisair",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TAIR",
+        "sector": "TRANSPORT - VOYAGES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STIL",
+        "isin": "",
+        "company": "Societe Tunisienne de l Industrie Laitiere (STIL)",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STIL"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STIP",
+        "isin": "TN0005030010",
+        "company": "Societe Tunisienne des Industries de Pneumatiques",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STIP",
+        "sector": "AUTOMOBILES ET EQUIPEMENTS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STS",
+        "isin": "TN0006170013",
+        "company": "Societe Tunisienne du Sucre",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SOTUV",
+        "isin": "TN0006560015",
+        "company": "Societe Tunisienne  de Verreries",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SOTUV",
+        "sector": "BIENS ET SERVICES INDUSTRIELS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SOTEM",
+        "isin": "TN0007600018",
+        "company": "SOTEMAIL",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SOTEM",
+        "sector": "BATIMENT ET MATERIAUX DE CONSTRUCTIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STPAP",
+        "isin": "TN0007630015",
+        "company": "Sotipapier",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STPAP",
+        "sector": "BRVM - INDUSTRIELS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "STPIL",
+        "isin": "TN0006660013",
+        "company": "SOTRAPIL",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=STPIL",
+        "sector": "PETROLE ET GAZ"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "MGR",
+        "isin": "TN0006580013",
+        "company": "SOTUMAG",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=MGR",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "SPHAX",
+        "isin": "TN0007560014",
+        "company": "Syphax Airlines",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=SPHAX",
+        "sector": "TRANSPORT - VOYAGES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TGH",
+        "isin": "TN0007650013",
+        "company": "Tawasol Group Holding",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TGH",
+        "sector": "TELECOMMUNICATIONS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TLNET",
+        "isin": "TN0007440019",
+        "company": "Telnet Holding",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TLNET",
+        "sector": "TECHNOLOGIE"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TRE",
+        "isin": "TN0007380017",
+        "company": "Tunis Re",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TRE",
+        "sector": "ASSURANCES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TLS",
+        "isin": "TN0002100907",
+        "company": "Tunisie Leasing",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TLS",
+        "sector": "SERVICES FINANCIERS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TPR",
+        "isin": "TN0007270010",
+        "company": "Tunisie Profiles Aluminium",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TPR",
+        "sector": "MATIERES PREMIERES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "TVAL",
+        "isin": "TN0007790017",
+        "company": "Tunisie Valeurs",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=TVAL",
+        "sector": "SERVICES FINANCIERS"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "UBCI",
+        "isin": "TN0002400505",
+        "company": "Union Bancaire pour le Commerce et l Industrie (UBCI)",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=UBCI",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "UIB",
+        "isin": "TN0003900107",
+        "company": "Union Internationale de Banques (UIB)",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=UIB",
+        "sector": "BANQUES"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "UADH",
+        "isin": "TN0007690019",
+        "company": "Universal Auto Distributors Holding",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=UADH",
+        "sector": "DISTRIBUTION"
+    },
+    {
+        "market": "Tunisia",
+        "ticker": "WIFAK",
+        "isin": "TN0007200017",
+        "company": "Wifak International Bank",
+        "lien": "en/stock-markets/bvmt/listed-companies/company?code=WIFAK",
+        "sector": "BANQUES"
+    }
+]
